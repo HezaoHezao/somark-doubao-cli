@@ -48,9 +48,9 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/HezaoHezao/somark-doubao.git"
+    "url": "git+https://github.com/HezaoHezao/somark-doubao-cli.git"
   },
   "bugs": {
-    "url": "https://github.com/HezaoHezao/somark-doubao/issues"
+    "url": "https://github.com/HezaoHezao/somark-doubao-cli/issues"
   }
 }
