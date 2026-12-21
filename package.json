@@ -1,0 +1,56 @@
+{
+  "name": "somark-doubao",
+  "version": "0.1.0",
+  "description": "SoMark 文档解析 CLI for the Doubao Work plugin: browser login, api / oxr / private tiers, no API keys",
+  "type": "module",
+  "bin": {
+    "somark-doubao": "dist/cli.mjs"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "build:dev": "tsup --env.DEV_BUILD 1",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [
+    "somark",
+    "doubao",
+    "pdf",
+    "document",
+    "parsing",
+    "cli"
+  ],
+  "author": "SoMark",
+  "license": "Apache-2.0",
+  "homepage": "https://somark.cn",
+  "dependencies": {
+    "@hyzyla/pdfium": "^2.1.12",
+    "@napi-rs/keyring": "^2.1.2",
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "open": "^10.1.0",
+    "ora": "^8.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.4.0",
+    "vitest": "^1.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HezaoHezao/somark-doubao.git"
+  },
+  "bugs": {
+    "url": "https://github.com/HezaoHezao/somark-doubao/issues"
+  }
+}
