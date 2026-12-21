@@ -1,6 +1,6 @@
-# somark-doubao
+# somark-doubao-cli
 
-SoMark 文档解析的命令行工具，供豆包工作插件「SoMark 文档解析」使用。它把 PDF、图片、Word 和 PowerPoint 解析成 Markdown 或结构化 JSON。
+SoMark 文档解析的命令行工具（安装后的命令名为 `somark-doubao`），供豆包工作插件「SoMark 文档解析」使用。它把 PDF、图片、Word 和 PowerPoint 解析成 Markdown 或结构化 JSON。
 
 - **登录**：在浏览器里登录 SoMark 账号并授权，不使用 API Key。
 - **三种使用方式**：官网、免费、私有化部署，都需要先登录。
@@ -11,7 +11,7 @@ SoMark 文档解析的命令行工具，供豆包工作插件「SoMark 文档解
 在豆包工作里使用插件时会自动安装。手动安装需要 Node.js 18 或更高版本：
 
 ```bash
-npm install -g somark-doubao
+npm install -g somark-doubao-cli
 ```
 
 ## 快速开始

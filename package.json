@@ -1,5 +1,5 @@
 {
-  "name": "somark-doubao",
+  "name": "somark-doubao-cli",
   "version": "0.1.0",
   "description": "SoMark 文档解析 CLI for the Doubao Work plugin: browser login, api / oxr / private tiers, no API keys",
   "type": "module",
